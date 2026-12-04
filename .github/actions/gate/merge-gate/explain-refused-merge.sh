@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/explain-refused-merge.sh. Profile digest: f41bbab4cd46. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/explain-refused-merge.sh. Profile digest: a33165bb793c. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The gate approved a pull request the forge would not merge or queue: say why on it.
 #
